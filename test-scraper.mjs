@@ -3,8 +3,8 @@ import * as cheerio from 'cheerio';
 import fs from 'fs';
 
 // Test credentials
-const username = process.env.EMWD_USERNAME || 'taylorlbird';
-const password = process.env.EMWD_PASSWORD || 'xut2cyx.zrp9bgk.KAE';
+const username = process.env.EMWD_USERNAME;
+const password = process.env.EMWD_PASSWORD;
 const meterId = '400027755';
 
 console.log('🔧 EMWD Scraper Test - Finding the data...\n');

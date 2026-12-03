@@ -25,7 +25,7 @@ A Dockerized Node.js application that scrapes water usage data from EMWD (Easter
    EMWD_USERNAME=your_username
    EMWD_PASSWORD=your_password
    EMWD_METER_ID=400027755
-   MQTT_HOST=10.33.103.125
+   MQTT_HOST=mqtt.local
    ```
 
 3. **Run with Docker**:
@@ -42,7 +42,7 @@ A Dockerized Node.js application that scrapes water usage data from EMWD (Easter
 | `EMWD_USERNAME` | - | Your EMWD portal username |
 | `EMWD_PASSWORD` | - | Your EMWD portal password |
 | `EMWD_METER_ID` | `400027755` | Your water meter ID |
-| `MQTT_HOST` | `10.33.103.125` | MQTT broker hostname/IP |
+| `MQTT_HOST` | `mqtt.local` | MQTT broker hostname/IP |
 | `MQTT_PORT` | `1883` | MQTT broker port |
 | `MQTT_USERNAME` | - | MQTT username (if required) |
 | `MQTT_PASSWORD` | - | MQTT password (if required) |

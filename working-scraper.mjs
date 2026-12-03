@@ -4,8 +4,8 @@ import fs from 'fs';
 
 // Configuration
 const config = {
-  username: process.env.EMWD_USERNAME || 'taylorlbird',
-  password: process.env.EMWD_PASSWORD || 'xut2cyx.zrp9bgk.KAE',
+  username: process.env.EMWD_USERNAME,
+  password: process.env.EMWD_PASSWORD,
   meterId: '400027755'
 };
 

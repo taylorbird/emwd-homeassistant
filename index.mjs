@@ -13,7 +13,7 @@ const config = {
     loginUrl: 'https://myaccount.emwd.org/app/capricorn?para=index'
   },
   mqtt: {
-    host: process.env.MQTT_HOST || '10.33.103.125',
+    host: process.env.MQTT_HOST || 'mqtt.local',
     port: parseInt(process.env.MQTT_PORT || '1883'),
     username: process.env.MQTT_USERNAME || '',
     password: process.env.MQTT_PASSWORD || '',

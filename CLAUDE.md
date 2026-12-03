@@ -45,7 +45,7 @@ All configuration is via environment variables:
 - `EMWD_USERNAME` - EMWD portal username
 - `EMWD_PASSWORD` - EMWD portal password  
 - `EMWD_METER_ID` - Water meter ID (default: 400027755)
-- `MQTT_HOST` - MQTT broker host (default: 10.33.103.125)
+- `MQTT_HOST` - MQTT broker host (default: mqtt.local)
 - `MQTT_PORT` - MQTT broker port (default: 1883)
 - `MQTT_USERNAME` - MQTT username (optional)
 - `MQTT_PASSWORD` - MQTT password (optional)
